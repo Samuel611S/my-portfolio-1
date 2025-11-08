@@ -8,7 +8,6 @@ import { ArrowRight, Download, Github, Linkedin, Mail, Phone } from "lucide-reac
 import { Button } from "@/components/ui/button"
 import ProjectCard from "@/components/project-card"
 import Testimonials from "@/components/testimonials"
-import ProjectScreenshots from "@/components/project-screenshots"
 import { projects } from "@/lib/projects"
 import { motion, useReducedMotion } from "framer-motion"
 
@@ -239,8 +238,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* Featured Client Work Screenshots */}
-      <ProjectScreenshots />
+
 
       {/* Testimonials Section */}
       <Testimonials />

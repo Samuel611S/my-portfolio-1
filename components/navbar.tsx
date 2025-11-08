@@ -49,7 +49,7 @@ export default function Navbar() {
     setIsScrolled(window.scrollY > 10)
     
     // Update active section based on scroll position
-    const sections = ["hero", "about", "skills", "projects", "featured-work", "testimonials", "contact"]
+    const sections = ["hero", "about", "skills", "projects", "testimonials", "contact"]
     const scrollPosition = window.scrollY + 150
     
     let currentSection = "hero"
@@ -103,7 +103,6 @@ export default function Navbar() {
     { name: "About", href: "#about", id: "about" },
     { name: "Skills", href: "#skills", id: "skills" },
     { name: "Projects", href: "#projects", id: "projects" },
-    { name: "Featured Work", href: "#featured-work", id: "featured-work" },
     { name: "Testimonials", href: "#testimonials", id: "testimonials" },
   ]
 
